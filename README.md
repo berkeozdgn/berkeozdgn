@@ -1,5 +1,8 @@
 
 <div align="center">
+  <img src="BANNER_DOSYA_ADI" width="100%" alt="Berke Özduğan">
+</div>
+<div align="center">
 
 # BERKE ÖZDUĞAN
 

@@ -41,34 +41,28 @@ I'm passionate about software development, artificial intelligence and building 
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
 <div align="center">
 
 <a href="https://github.com/berkeozdgn/CampusAI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=berkeozdgn&repo=CampusAI&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/berkeozdgn/Flutter_43">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=berkeozdgn&repo=Flutter_43&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/berkeozdgn/PythonCourse">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=berkeozdgn&repo=PythonCourse&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=berkeozdgn&repo=CampusAI&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
 
-### 🧠 CampusAI
-An offline AI assistant for university students built with Ollama and Streamlit.
+### 🧠 CampusAI – Offline AI Assistant
 
-### 📱 Flutter_43
-A collaborative Flutter application development project.
+An offline AI assistant designed for university students.
 
-### 🐍 PythonCourse
-Python programming exercises and learning projects.
+**Technologies:**
+- Python
+- Ollama
+- Streamlit
+- Artificial Intelligence
 
----
+[Explore CampusAI →](https://github.com/berkeozdgn/CampusAI)
+
 
 ## 📊 GitHub Statistics
 
